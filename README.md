@@ -1,4 +1,4 @@
-<![CDATA[<p align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Riverpod-00B4D8?style=for-the-badge&logo=dart&logoColor=white" alt="Riverpod" />
@@ -114,8 +114,9 @@ flutter run
 
 ## ⚠️ Important — Android Internet Permission
 
-> [!CAUTION]
-> **If you are testing on an Android device or emulator**, you **must** ensure the Internet permission is declared in your `AndroidManifest.xml`. Without this, all API calls will silently fail.
+> **🚨 CRITICAL FOR ANDROID USERS:**
+>
+> If you are testing on an **Android device or emulator**, you **must** ensure the Internet permission is declared in your `AndroidManifest.xml`. Without this, **all API calls will silently fail**.
 
 Open the file at:
 
@@ -219,4 +220,3 @@ This project is open source and available under the [MIT License](LICENSE).
 <p align="center">
   Built with ❤️ using Flutter & Riverpod
 </p>
-]]>
